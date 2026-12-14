@@ -42,6 +42,19 @@ Pour les tables très lourdes, il vaut mieux filtrer **avant** le chargement : d
 
 [ :octicons-arrow-right-24: Charger une couche depuis la base de données](./installer_certificats_base_de_donnees.md#charger-une-couche).
 
+
+## Filtrer depuis la table attributaire
+
+Ouvrez la [table attributaire](./creer_modifier_couche.md#modification-de-la-table-attributaire) d'une couche.  
+Cliquez sur l'icone ++"Filtre"++ en haut, dans la barre d'outils de la table attributaire.  
+Tous les champs de colonnes sont alors listés, vous pouvez modifier la condition de filtre sur chaque colonne en cliquant sur ++"Exclure un champ"++ : égal, contient, ...
+
+![](./img/filtrer_table_attributaire.png)
+
+Enfin, ajoutez la condition dans l'encadré blanc qui correspond à votre condition.
+
+Pour **valider** le filtre, cliquer sur le bouton en bas à droite ++"Filtrer les entités"++. 
+
 ---
 
 ## Écrire un filtre

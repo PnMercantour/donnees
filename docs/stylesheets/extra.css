@@ -142,3 +142,12 @@
   color: var(--md-primary-fg-color--dark);
   margin-right: 0.3rem;
 }
+
+
+/* Surlignage ==texte== : vert Parc, clair et sombre */
+:root,
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --pnm-vert: #43B02A;
+  --md-typeset-mark-color: color-mix(in srgb, var(--pnm-vert) 40%, transparent);
+}
